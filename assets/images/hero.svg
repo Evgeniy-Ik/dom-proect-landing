@@ -1,0 +1,13 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='933' viewBox='0 0 1400 933'>
+  <defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#d8ccb8'/><stop offset='100%' stop-color='#9fb3a3'/></linearGradient></defs>
+  <rect width='1400' height='933' fill='url(#g)'/>
+  <rect x='0' y='560' width='1400' height='373' fill='#8fa188' opacity='.35'/>
+  <g fill='#f6f1e8' stroke='#6b7a6d' stroke-width='6'>
+    <rect x='360' y='360' width='680' height='300' rx='4'/>
+    <path d='M320 360 L700 170 L1080 360 Z' fill='#b08968' stroke='#8a684a'/>
+    <rect x='430' y='430' width='140' height='170' fill='#dfe8e1'/>
+    <rect x='610' y='430' width='140' height='170' fill='#dfe8e1'/>
+    <rect x='790' y='430' width='180' height='230' fill='#cfd8d1'/>
+  </g>
+  <text x='700' y='790' font-family='Arial,sans-serif' font-size='34' fill='#2b312d' text-anchor='middle'>Замените на фото вашего дома</text>
+</svg>
